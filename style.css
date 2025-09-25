@@ -1,0 +1,333 @@
+.bar{
+    border-radius: 0;  
+    display: flex;
+    position:sticky;
+    top:0;
+    z-index:99999
+}
+#logo{
+    padding: 10px;
+}
+#header{
+    margin-top: 5px;
+    margin-left: 15px;
+    font-size: 20px;
+    font-style:italic;
+    font-weight: 100;
+    color: white;
+}
+.menu{
+    margin-top: 8px;
+}
+#home{
+    margin-left: 220px;
+}
+.services:hover{
+    cursor: pointer;
+}
+#homepage{
+    display: flex;
+}
+#quote{ 
+    margin-left: 200px;
+
+}
+body{
+    background-color:whitesmoke;
+}
+#eye{
+    margin-top: 70px;
+    margin-left: 20px;
+}
+#vision{
+    font-size: 40px;
+     margin-top: 85px;
+     margin-left: 110px;
+    font-family: merienda;
+}
+#mission{
+    font-family: merienda;
+    margin-top: 85px;
+    display: flex;
+    margin-left: 20px;
+}
+#mission:before{
+    content :'Our Mission..';
+    animation:animate 4s 1;
+    font-size: 40px;
+}
+@keyframes animate{
+    0%{
+        font-size: 40px;
+        opacity:0;
+    }
+    100%{
+        font-size: 40px;
+        opacity:1;
+    }
+}
+#display{
+    margin-top: -40px;
+    height: 90%;  
+}
+#our_doc{
+    font-family: cursive;
+    color: black;
+    font-weight: 600;
+}
+#our_hosp{
+
+    color: black;
+    font-weight: 600;
+}
+#doc_name{
+    font-family: cursive;
+}
+.card1 {
+    box-shadow: 8px 8px 8px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    width: 90%;
+    height: 90%;
+    padding: 20px;
+    margin-top: 30px;
+    margin-left: 20px;
+    border-radius: 30px;
+}
+
+.mom img{
+   border-top-left-radius:30px ;
+   border-top-right-radius:30px ;
+}
+.mom:hover {
+    box-shadow: 0 40px 16px 0 rgba(0,0,0,0.2);
+  }
+.container {
+    padding: 2px 16px;
+  }
+#main_doc{
+    display: flex;
+}
+#main_hosp{
+    display: flex;
+}
+#about_doc{
+    margin-top: 40px;
+    width: 50%;
+}
+#about_hosp{
+    margin-top: 40px;
+    width: 50%;
+}
+#para{
+    font-size: 20px;
+}
+.card3 {
+    box-shadow: 0 8px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    width: 22%;
+    margin-top: -280px;
+    margin-left: 730px;
+    border-radius: 30px;
+}
+.mom {
+    box-shadow: 0 12px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    width: 20%;
+    margin-top: 50px;
+    margin-left: 200px;
+    border-radius: 30px;
+    color: rgb(201, 2, 2);
+}
+.card4{
+    box-shadow: 8px 8px 8px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    width: 80%;
+    height: 75%;
+    margin-top: 50px;
+    padding: 30px;
+    padding-bottom: 50px;
+    margin-left: 280px;
+    border-radius: 30px;
+}
+
+.card3 img{
+    border-radius: 30px;
+ }
+
+.card3:hover {
+    box-shadow: 0 40px 16px 0 rgba(0,0,0,0.2);
+  }
+#para2{
+    font-size: 20px;
+}
+.nabh{
+    margin-top: 140px;
+    margin-left: 90px;
+}
+*{
+    scroll-behavior: smooth;
+}
+body{
+    overflow-x: hidden;
+}
+#homepage img{
+border-radius: 10%;
+}
+hr{
+    width: 90%;
+    border: 1px ridge grey;
+}
+#button{
+    margin-left: 200px;
+    margin-top: 100px;
+}
+.bt{
+    height: 12%;
+}
+#tagline{
+    margin-left: 170px;
+    margin-top: 20px;
+}
+#foot{
+    margin-left: 70px;
+    font-size: 15px;
+    color: black;
+}
+#footer{
+    display:flex;
+}
+.fa{
+    margin-left: 600px; 
+}
+#ad{
+    margin-left: 70px;
+    color: black;
+}
+#address{
+    display: flex;
+}
+#map{
+margin-left: 130px;
+}
+#ekta{
+    width: 180px;
+    height: 250px;
+    box-shadow: 5px 5px 5px 5px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    border-radius: 10px;
+    background-color: #ebeaea;
+    color: black;
+    margin-left: 100px;
+}
+#ekta img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#doc2{
+    display: flex;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+#atul{
+    width: 180px;
+    height: 250px;
+    box-shadow: 5px 5px 5px 5px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    margin-left: 100px;
+    border-radius: 10px;
+    background-color: #ebeaea;
+    color: black;
+}
+#atul img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#ram{
+    width: 180px;
+    height: 250px;
+    box-shadow: 5px 5px 5px 5px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    margin-left: 100px;
+    border-radius: 10px;
+    background-color: #ebeaea;
+    color: black;
+}
+#ram img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.name{
+    margin-top: 10px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 100;
+    color: rgb(201, 2, 2);
+}
+.continue{
+    color: blue;
+    font-size: 20px;
+}
+#doc1{
+    font-family: cursive;
+    font-weight: 600;
+}
+#ramkumar{
+    margin: 50px;
+    border-radius: 20px;
+    padding: 10px;
+    padding-top: 2px;
+    margin-top: 10px;
+    margin-bottom: 2px;
+}
+#education{
+    font-weight: 550;
+    font-size: 20px;
+    color: black;
+}
+#experience{
+    font-weight: 550;
+    font-size: 20px;
+    color: black;
+}
+.para{
+    font-size: 18px;
+}
+.list{
+    font-size: 15px;
+}
+#about_ram{
+    font-size: 17px;
+}
+#atul_guj{
+    margin: 50px;
+    border-radius: 20px;
+    padding: 10px;
+    padding-top: 2px;
+    margin-top: 30px;
+    margin-bottom: 2px;
+}
+#ekta_agarwal{
+ 
+    margin: 50px;
+    border-radius: 20px;
+    padding: 10px;
+    padding-top: 2px;
+    margin-top: 30px;
+    margin-bottom: 2px;
+    padding-bottom: 10px;
+}
+#about_ekta{
+    font-size: 17px;
+}
+#about_atul{
+    font-size: 18px;
+}
+.service_heading{
+    color: rgb(30, 125, 214);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 550;
+    font-size: 25px;
+}
+.content{
+    font-size: 17px;
+}
